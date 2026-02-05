@@ -9,3 +9,7 @@ This repository is used to test automated processes for creating and managing fi
 ## Usage
 
 Instructions on how to use this repository would go here.
+
+## Automated Test
+
+This line was added as part of an automated test to create a pull request.
